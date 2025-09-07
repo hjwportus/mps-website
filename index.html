@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Metropolitan Police Logging System</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Metropolitan Police Logging System</h1>
+
+    <label for="logType">Select Log Type:</label>
+    <select id="logType">
+      <option value="">-- Select --</option>
+      <option value="arrest">Arrest Log</option>
+      <option value="traffic">Traffic Stop Log</option>
+    </select>
+
+    <form id="logForm" class="hidden">
+      <div class="form-group">
+        <label>Officer Name:</label>
+        <textarea name="officerName" required></textarea>
+      </div>
+
+      <div class="form-group">
+        <label>Suspect Name:</label>
+        <textarea name="suspectName" required></textarea>
+      </div>
+
+      <div id="extraFields"></div>
+
+      <button type="submit">Submit Log</button>
+    </form>
+
+    <!-- Preview box -->
+    <div id="embedPreview" class="hidden"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
